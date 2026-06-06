@@ -1,0 +1,23 @@
+@startuml directed_association
+!pragma layout smetana
+!include _style.iuml
+skinparam classAttributeIconSize 0
+title 1.1.3.2  Directed Association  (CLIController --> ChartGenerator)
+
+class CLIController {
+  - chart_generator : ChartGenerator
+  + show_result(data)
+}
+
+class ChartGenerator {
+  + generate(chart_type, data, title, file_name)
+}
+
+CLIController --> ChartGenerator : requests chart
+note bottom of ChartGenerator
+  One-way link: the controller
+  knows ChartGenerator, but
+  ChartGenerator does not know
+  about the controller.
+end note
+@enduml

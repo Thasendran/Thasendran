@@ -1,0 +1,25 @@
+@startuml aggregation
+!pragma layout smetana
+!include _style.iuml
+skinparam classAttributeIconSize 0
+title 1.1.3.3  Aggregation  (BookRepository o-- Book)
+
+class BookRepository {
+  - books : List<Book>
+  + add_books(books)
+  + get_all_books()
+}
+
+class Book {
+  + title
+  + author
+  + year
+}
+
+BookRepository o-- "0..*" Book : manages
+note bottom of Book
+  Weak "whole-part" link.
+  Book objects can still exist
+  independently of the repository.
+end note
+@enduml

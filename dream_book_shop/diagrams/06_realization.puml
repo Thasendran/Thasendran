@@ -1,0 +1,29 @@
+@startuml realization
+!pragma layout smetana
+!include _style.iuml
+skinparam classAttributeIconSize 0
+title 1.1.3.6  Realization  (AnalysisStrategy <|.. analysis classes)
+
+interface AnalysisStrategy {
+  + analyse(books)
+}
+
+class PublicationTrendAnalysis {
+  + analyse(books)
+}
+class TopAuthorAnalysis {
+  + analyse(books)
+}
+class MissingISBNAnalysis {
+  + analyse(books)
+}
+
+AnalysisStrategy <|.. PublicationTrendAnalysis
+AnalysisStrategy <|.. TopAuthorAnalysis
+AnalysisStrategy <|.. MissingISBNAnalysis
+note bottom of AnalysisStrategy
+  Each class implements the
+  interface contract but provides
+  a different algorithm (polymorphism).
+end note
+@enduml

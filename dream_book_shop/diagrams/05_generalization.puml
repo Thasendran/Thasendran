@@ -1,0 +1,31 @@
+@startuml generalization
+!pragma layout smetana
+!include _style.iuml
+skinparam classAttributeIconSize 0
+title 1.1.3.5  Generalization  (Chart <|-- BarChart / LineChart / PieChart)
+
+abstract class Chart {
+  + output_dir
+  + generate(data, title, file_name)
+  + save(file_name)
+}
+
+class BarChart {
+  + generate(data, title, file_name)
+}
+class LineChart {
+  + generate(data, title, file_name)
+}
+class PieChart {
+  + generate(data, title, file_name)
+}
+
+Chart <|-- BarChart
+Chart <|-- LineChart
+Chart <|-- PieChart
+note bottom of Chart
+  "is-a" relationship. Each subclass
+  inherits shared behaviour and
+  overrides generate().
+end note
+@enduml

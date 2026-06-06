@@ -1,0 +1,23 @@
+@startuml composition
+!pragma layout smetana
+!include _style.iuml
+skinparam classAttributeIconSize 0
+title 1.1.3.4  Composition  (CLIController *-- InputValidator)
+
+class CLIController {
+  - validator : InputValidator
+  + run()
+}
+
+class InputValidator {
+  + validate_menu_choice(value)
+}
+
+CLIController *-- InputValidator : owns
+note bottom of InputValidator
+  Strong ownership. The validator is
+  created and destroyed with the
+  controller and has no meaning
+  outside it.
+end note
+@enduml

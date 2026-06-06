@@ -1,0 +1,21 @@
+@startuml usage_dependency
+!pragma layout smetana
+!include _style.iuml
+skinparam classAttributeIconSize 0
+title 1.1.3.8  Usage Dependency  (DatasetLoader ..> CsvReader)
+
+class DatasetLoader {
+  + load_books()
+}
+
+class CsvReader <<utility>> {
+  + read_rows(path)
+}
+
+DatasetLoader ..> CsvReader : <<use>>
+note bottom of CsvReader
+  The reader is used only during the
+  loading operation and is not kept
+  as part of the loader's identity.
+end note
+@enduml

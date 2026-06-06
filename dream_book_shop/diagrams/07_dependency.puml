@@ -1,0 +1,21 @@
+@startuml dependency
+!pragma layout smetana
+!include _style.iuml
+skinparam classAttributeIconSize 0
+title 1.1.3.7  Dependency  (ReportGenerator ..> BookAnalyser)
+
+class ReportGenerator {
+  + build_summary(analyser, books)
+}
+
+class BookAnalyser {
+  + calculate_publication_trends(books)
+}
+
+ReportGenerator ..> BookAnalyser : uses result
+note bottom of BookAnalyser
+  Temporary use. ReportGenerator does
+  not store the analyser; it only uses
+  its output to build a summary.
+end note
+@enduml

@@ -1,0 +1,501 @@
+BNB_ID,Title,Author,Publisher,ISBN,Language,Year
+GB000001,Tales of Watchmen,Robert Kirkman,Dark Horse Comics,9788196001338,English,1992
+GB000002,Eternal Maus,,Pantheon Books,9784026542351,English,2023
+GB000003,Tales of X-Men,Garth Ennis,Scholastic,9787816184959,English,1988
+GB000004,Tales of Sandman,Will Eisner,Vertigo,9781647525534,Italian,2000
+GB000005,Tales of Saga,Raina Telgemeier,Dark Horse Comics,,English,2010
+GB000006,Shadow of the Daredevil,Jack Kirby,Drawn and Quarterly,9782423884969,English,2015
+GB000007,Adventures in Batman,Herge,Drawn and Quarterly,9781226916697,English,1989
+GB000008,Eternal Watchmen,Stan Lee,Fantagraphics,9781462704828,German,2007
+GB000009,Legends of Smile,Bryan Lee O'Malley,Dark Horse Comics,9788809570154,English,1996
+GB000010,Adventures in Sin City,Frank Miller,Drawn and Quarterly,9782278248963,Japanese,2020
+GB000011,Adventures in Hellboy,Mark Millar,IDW Publishing,9787133150983,English,2019
+GB000012,The Sin City,Neil Gaiman,Dark Horse Comics,9785183473829,English,1988
+GB000013,Adventures in Tintin,Brian Michael Bendis,Dark Horse Comics,9785667010651,English,2013
+GB000014,Adventures in Fables,Chris Claremont,Image Comics,9787317810801,English,2003
+GB000015,Adventures in Saga,Brian Michael Bendis,Drawn and Quarterly,9780260647468,English,2011
+GB000016,Dark Batman,Jack Kirby,Vertigo,9789805009788,English,1989
+GB000017,Eternal Sin City,Brian K. Vaughan,Marvel Comics,9786193990916,English,2001
+GB000018,Shadow of the Smile,Art Spiegelman,Vertigo,9783462475107,English,2006
+GB000019,Shadow of the Spider-Man,Frank Miller,Fantagraphics,9782513542784,English,2002
+GB000020,Eternal Watchmen,Raina Telgemeier,Vertigo,9782411824493,Spanish,1992
+GB000021,Adventures in Bone,Herge,Drawn and Quarterly,9781640052427,English,1989
+GB000022,Amazing Fables,Alan Moore,Marvel Comics,9788059826204,English,1995
+GB000023,The X-Men,Jack Kirby,Dark Horse Comics,9788692322602,French,2008
+GB000024,Secret Preacher,Will Eisner,Vertigo,,English,1992
+GB000025,Adventures in Astro City,Art Spiegelman,Vertigo,9785868501429,Japanese,2003
+GB000026,Legends of Sandman,Stan Lee,Scholastic,,English,2006
+GB000027,Eternal Maus,Garth Ennis,Pantheon Books,9789514846564,English,2007
+GB000028,Adventures in Preacher,Mark Millar,Image Comics,9786804436995,French,2005
+GB000029,Dark Maus,Herge,Drawn and Quarterly,9781489513433,Japanese,
+GB000030,Adventures in Tintin,Bryan Lee O'Malley,Marvel Comics,9783676320163,English,2022
+GB000031,Eternal Akira,Neil Gaiman,Fantagraphics,9787278895798,English,1993
+GB000032,Eternal Akira,Brian K. Vaughan,Drawn and Quarterly,9784873471434,English,2001
+GB000033,Eternal Sin City,Grant Morrison,Image Comics,9783166587603,English,1995
+GB000034,Amazing Watchmen,Jeff Smith,Pantheon Books,9784668893734,English,2008
+GB000035,The Astro City,Art Spiegelman,Pantheon Books,9782980699016,German,n.d.
+GB000036,Chronicles of Sandman,Robert Kirkman,Pantheon Books,,English,2015
+GB000037,Secret Persepolis,Frank Miller,DC Comics,9783092327193,German,2001
+GB000038,Legends of X-Men,Brian K. Vaughan,Scholastic,,French,1993
+GB000039,Adventures in Spider-Man,Marjane Satrapi,Scholastic,9780586518506,Japanese,2022
+GB000040,Tales of Preacher,Garth Ennis,Drawn and Quarterly,9782849877694,German,2013
+GB000041,Adventures in Sin City,Robert Kirkman,Drawn and Quarterly,9789965075273,English,2015
+GB000042,Legends of Daredevil,Robert Kirkman,Scholastic,9788083136783,German,2003
+GB000043,Dark Akira,Alan Moore,Marvel Comics,9783495788568,English,2011
+GB000044,Dark Bone,Marjane Satrapi,Vertigo,9785182337498,English,1998
+GB000045,Tales of Maus,,Dark Horse Comics,9780824008427,English,2005
+GB000046,The Hellboy,Osamu Tezuka,Drawn and Quarterly,9780471167190,English,1997
+GB000047,Shadow of the Hellboy,Frank Miller,Dark Horse Comics,9789993867749,English,2012
+GB000048,Legends of Sandman,Bryan Lee O'Malley,Marvel Comics,9783412328120,Spanish,1999
+GB000049,Shadow of the Tintin,Marjane Satrapi,DC Comics,9787134936183,English,2004
+GB000050,Legends of Batman,Frank Miller,DC Comics,9789947174648,English,2005
+GB000051,Dark Sin City,Bryan Lee O'Malley,DC Comics,,Japanese,2006
+GB000052,Chronicles of Tintin,Herge,Drawn and Quarterly,9789671756551,Spanish,1997
+GB000053,Secret Preacher,Osamu Tezuka,Vertigo,9788071545168,French,2011
+GB000054,The Fables,Chris Claremont,Pantheon Books,9785977034824,English,2019
+GB000055,Dark Spider-Man,Alan Moore,Scholastic,9784808613171,Japanese,1996
+GB000056,Chronicles of Tintin,Marjane Satrapi,Fantagraphics,9787737826398,German,2012
+GB000057,Chronicles of Sin City,Robert Kirkman,Pantheon Books,9784044997278,English,2018
+GB000058,Secret Fables,Raina Telgemeier,Pantheon Books,9783396360576,English,2006
+GB000059,Chronicles of Tintin,Neil Gaiman,Image Comics,,English,2023
+GB000060,Legends of Daredevil,Bryan Lee O'Malley,Pantheon Books,9788657809134,French,2007
+GB000061,Tales of Preacher,Stan Lee,Marvel Comics,9780050455623,English,2005
+GB000062,Shadow of the Saga,Brian K. Vaughan,Image Comics,9789379237474,English,2010
+GB000063,Dark Hellboy,Raina Telgemeier,Image Comics,9789464743671,English,2008
+GB000064,Shadow of the X-Men,Jeff Smith,Vertigo,9780640909743,Italian,2004
+GB000065,Secret Persepolis,Jack Kirby,Scholastic,9781047095214,English,1994
+GB000066,Amazing Saga,Jack Kirby,Image Comics,9788842474517,Japanese,2009
+GB000067,Chronicles of Persepolis,,Fantagraphics,9780481754965,English,2011
+GB000068,Adventures in Tintin,Alan Moore,Scholastic,9785931746120,Japanese,2021
+GB000069,Legends of Tintin,Stan Lee,Marvel Comics,9782675869261,English,2020
+GB000070,Shadow of the Preacher,Robert Kirkman,DC Comics,9787735158506,French,1999
+GB000071,Tales of Akira,Frank Miller,Dark Horse Comics,9780053293183,French,2024
+GB000072,Adventures in Daredevil,Grant Morrison,Scholastic,9782842102053,English,1995
+GB000073,The Saga,Robert Kirkman,DC Comics,9788117758917,English,2012
+GB000074,Shadow of the Sandman,Herge,Vertigo,9780766177115,English,1987
+GB000075,Tales of Batman,Robert Kirkman,Scholastic,9785698478961,French,2021
+GB000076,Tales of Fables,Jack Kirby,Pantheon Books,9786576615654,English,2000
+GB000077,Chronicles of Tintin,Frank Miller,Marvel Comics,9786152809885,Japanese,1991
+GB000078,Amazing X-Men,Brian Michael Bendis,DC Comics,9784519832731,Italian,2024
+GB000079,Eternal X-Men,Stan Lee,Vertigo,9788998094024,English,2013
+GB000080,Legends of Daredevil,Garth Ennis,DC Comics,9789612018366,English,1995
+GB000081,Chronicles of X-Men,Marjane Satrapi,IDW Publishing,9789102290147,German,2022
+GB000082,Dark Akira,Brian Michael Bendis,Vertigo,9781561497840,English,2018
+GB000083,Shadow of the Sandman,Alan Moore,Dark Horse Comics,9782445107622,English,1999
+GB000084,Adventures in Smile,Raina Telgemeier,IDW Publishing,9786071596966,English,1988
+GB000085,Amazing Watchmen,Art Spiegelman,Image Comics,9785161369681,Japanese,2015
+GB000086,Legends of Daredevil,Will Eisner,IDW Publishing,9788188355231,German,
+GB000087,Chronicles of Batman,Frank Miller,Image Comics,,Spanish,2017
+GB000088,Dark Hellboy,Robert Kirkman,Scholastic,9781477005411,English,2018
+GB000089,Eternal Astro City,,Scholastic,9787935978207,English,1988
+GB000090,Secret Sin City,Herge,Image Comics,9787889255466,English,2014
+GB000091,Shadow of the Sandman,Art Spiegelman,Marvel Comics,9786449251925,English,2021
+GB000092,Amazing Batman,Bryan Lee O'Malley,Marvel Comics,9785281685054,English,2010
+GB000093,Adventures in Daredevil,Osamu Tezuka,Dark Horse Comics,9782141888059,English,n.d.
+GB000094,Chronicles of Saga,Brian K. Vaughan,Scholastic,9787065379473,Japanese,1996
+GB000095,Legends of Tintin,Jack Kirby,IDW Publishing,9787746886239,French,n.d.
+GB000096,The Tintin,Garth Ennis,Fantagraphics,9781412478261,Spanish,2019
+GB000097,Adventures in Akira,Garth Ennis,DC Comics,9788536153051,English,2011
+GB000098,Secret Batman,Grant Morrison,DC Comics,9782779010432,English,2016
+GB000099,Shadow of the Smile,Brian Michael Bendis,Marvel Comics,9784103697117,German,2001
+GB000100,The Smile,Jeff Smith,Dark Horse Comics,9786095396218,German,2004
+GB000101,Tales of Smile,Raina Telgemeier,Fantagraphics,9788067065405,Japanese,2018
+GB000102,Secret Persepolis,Stan Lee,Scholastic,,German,2007
+GB000103,Dark Sandman,Marjane Satrapi,Dark Horse Comics,9780548687403,English,1998
+GB000104,The Daredevil,Robert Kirkman,Marvel Comics,9786765277584,Japanese,2013
+GB000105,Amazing Sin City,Brian Michael Bendis,Scholastic,9788451154479,Italian,1997
+GB000106,Chronicles of Akira,Garth Ennis,Drawn and Quarterly,9789640165820,English,unknown
+GB000107,Dark Sandman,Grant Morrison,Marvel Comics,9785690927557,English,2009
+GB000108,Shadow of the Batman,Herge,IDW Publishing,9783102786814,English,2003
+GB000109,Dark Maus,Bryan Lee O'Malley,Vertigo,9783121727155,French,2017
+GB000110,Eternal Fables,Marjane Satrapi,Vertigo,9785831323705,Japanese,1997
+GB000111,Secret Akira,Raina Telgemeier,Image Comics,9781467866912,French,1991
+GB000112,Tales of Akira,Chris Claremont,Fantagraphics,9789226801824,English,2021
+GB000113,Secret Persepolis,Garth Ennis,Fantagraphics,9784384249818,Japanese,1991
+GB000114,Shadow of the Batman,Brian K. Vaughan,Scholastic,9785900109439,German,2024
+GB000115,The Tintin,Raina Telgemeier,Vertigo,9787364710276,French,2005
+GB000116,Adventures in Daredevil,Bryan Lee O'Malley,,9785625881537,English,2006
+GB000117,Dark Persepolis,Grant Morrison,Marvel Comics,9789632595327,English,2010
+GB000118,Dark Tintin,Marjane Satrapi,Drawn and Quarterly,9788733950047,English,2011
+GB000119,Dark Hellboy,Raina Telgemeier,DC Comics,9782456506098,Japanese,2013
+GB000120,Eternal Hellboy,Frank Miller,Pantheon Books,9784991216558,English,2021
+GB000121,Chronicles of Maus,Bryan Lee O'Malley,Fantagraphics,9780025787298,English,unknown
+GB000122,Secret Saga,Mark Millar,Scholastic,9789588879470,German,2005
+GB000123,Tales of Preacher,Jeff Smith,Vertigo,9789749930972,Japanese,1987
+GB000124,Shadow of the Astro City,Grant Morrison,Dark Horse Comics,9783075626368,English,1993
+GB000125,Dark Sandman,Grant Morrison,Fantagraphics,9787865278585,English,2006
+GB000126,Legends of Tintin,Jack Kirby,Dark Horse Comics,9783443757584,English,2005
+GB000127,Shadow of the Fables,Mark Millar,Pantheon Books,9784041574733,Japanese,1995
+GB000128,Legends of Fables,Robert Kirkman,Image Comics,9783308330165,English,2023
+GB000129,Tales of Batman,Alan Moore,Fantagraphics,9786773454019,Italian,1996
+GB000130,The Saga,Brian Michael Bendis,Image Comics,9786724004991,Spanish,1988
+GB000131,Secret Hellboy,Chris Claremont,Fantagraphics,,English,1994
+GB000132,Secret Hellboy,Jeff Smith,Dark Horse Comics,9786851612275,English,2011
+GB000133,The Bone,Mark Millar,Dark Horse Comics,9785499045301,English,2003
+GB000134,Chronicles of Astro City,Herge,Vertigo,9785933272795,French,2004
+GB000135,Eternal Tintin,Raina Telgemeier,Dark Horse Comics,9781878519108,German,2024
+GB000136,Adventures in Fables,Grant Morrison,Image Comics,9787139718707,English,n.d.
+GB000137,Dark Sandman,Raina Telgemeier,Drawn and Quarterly,9780640391065,French,2005
+GB000138,Eternal Sandman,Frank Miller,Drawn and Quarterly,9782265676618,English,n.d.
+GB000139,Tales of Saga,Raina Telgemeier,Pantheon Books,9780047868633,English,2000
+GB000140,Chronicles of Bone,Jack Kirby,Marvel Comics,9789033119079,English,2012
+GB000141,The Persepolis,Neil Gaiman,Pantheon Books,9783028439599,English,2020
+GB000142,Secret Persepolis,Marjane Satrapi,Image Comics,9783644089268,Italian,2019
+GB000143,Secret Astro City,Herge,IDW Publishing,9782462873342,French,2012
+GB000144,The Fables,Brian Michael Bendis,Pantheon Books,9786343517518,English,1994
+GB000145,Adventures in Sandman,Robert Kirkman,Pantheon Books,9780139837354,French,2024
+GB000146,The Maus,Jack Kirby,Marvel Comics,9783936385467,German,2016
+GB000147,Secret Hellboy,Robert Kirkman,IDW Publishing,9787175355609,English,2017
+GB000148,Chronicles of Watchmen,Robert Kirkman,Fantagraphics,9786423536937,Spanish,2023
+GB000149,Secret Bone,Osamu Tezuka,Drawn and Quarterly,9782287280801,English,2008
+GB000150,The Watchmen,Brian Michael Bendis,Image Comics,9781203875099,Japanese,2000
+GB000151,Dark Watchmen,Alan Moore,Fantagraphics,9780848408621,English,1986
+GB000152,Eternal Batman,Will Eisner,Dark Horse Comics,9785461567933,French,2002
+GB000153,Tales of Sandman,Frank Miller,Pantheon Books,9787002176591,English,2021
+GB000154,The Persepolis,Jack Kirby,Scholastic,9781489025039,English,unknown
+GB000155,Amazing Sin City,Marjane Satrapi,Image Comics,9786856218501,English,2022
+GB000156,Tales of Daredevil,Bryan Lee O'Malley,Scholastic,9785047735866,Spanish,2011
+GB000157,Shadow of the Astro City,,Scholastic,9781142626551,English,2001
+GB000158,Legends of Akira,Garth Ennis,Vertigo,9782678886101,English,1991
+GB000159,Tales of Daredevil,Mark Millar,DC Comics,9781839826224,English,2010
+GB000160,Dark Batman,Frank Miller,Image Comics,9784715437993,English,2012
+GB000161,Chronicles of Hellboy,Alan Moore,Pantheon Books,9785756924593,English,2010
+GB000162,Chronicles of Astro City,Art Spiegelman,Vertigo,9789356465193,German,2017
+GB000163,Eternal Saga,Raina Telgemeier,DC Comics,9783741672434,Spanish,2015
+GB000164,Amazing Astro City,Frank Miller,Drawn and Quarterly,9789688680589,Italian,2016
+GB000165,Tales of Spider-Man,Will Eisner,IDW Publishing,9789656101438,English,1988
+GB000166,Eternal Persepolis,Chris Claremont,IDW Publishing,9788250714611,English,2023
+GB000167,Chronicles of X-Men,Marjane Satrapi,IDW Publishing,,English,1999
+GB000168,Tales of Watchmen,Art Spiegelman,Marvel Comics,9783828258673,French,1996
+GB000169,Chronicles of Saga,,Pantheon Books,9787966033419,English,1998
+GB000170,Eternal Saga,Garth Ennis,IDW Publishing,9784785969691,English,1993
+GB000171,Dark Saga,Marjane Satrapi,Scholastic,9785134125286,English,1994
+GB000172,Chronicles of Astro City,Brian Michael Bendis,Image Comics,,English,2020
+GB000173,Secret Watchmen,Osamu Tezuka,Image Comics,9788876767721,English,2010
+GB000174,Adventures in Hellboy,Neil Gaiman,Vertigo,9782797881914,English,2004
+GB000175,Secret Fables,Neil Gaiman,Drawn and Quarterly,9781340745171,English,2013
+GB000176,Adventures in Maus,Jeff Smith,IDW Publishing,9782923309584,Japanese,2013
+GB000177,Chronicles of Daredevil,Marjane Satrapi,Vertigo,9781260422325,English,2018
+GB000178,Amazing Tintin,Grant Morrison,Scholastic,9786711684577,French,2012
+GB000179,The Sin City,Chris Claremont,IDW Publishing,9786363745458,Japanese,2020
+GB000180,Shadow of the Tintin,Art Spiegelman,DC Comics,9780127706324,English,2015
+GB000181,Legends of Sin City,Garth Ennis,Vertigo,,English,1996
+GB000182,Shadow of the Persepolis,Herge,Drawn and Quarterly,9781627136111,English,2007
+GB000183,Legends of Batman,Mark Millar,Image Comics,9781890927532,French,1995
+GB000184,Shadow of the Akira,Jack Kirby,Marvel Comics,9781965652341,Japanese,1994
+GB000185,Shadow of the Hellboy,Alan Moore,Vertigo,9788364037613,English,2024
+GB000186,Shadow of the Sin City,Herge,DC Comics,9782696582710,Italian,2006
+GB000187,The Bone,Jack Kirby,DC Comics,9788486661889,Spanish,2011
+GB000188,Tales of Hellboy,,Fantagraphics,9788569146303,Spanish,1995
+GB000189,Amazing Spider-Man,Chris Claremont,Scholastic,9782102027588,French,2005
+GB000190,Legends of Saga,Garth Ennis,Image Comics,9781056481491,German,2003
+GB000191,Eternal X-Men,Neil Gaiman,Drawn and Quarterly,9785241913800,Japanese,1996
+GB000192,The Persepolis,Neil Gaiman,Drawn and Quarterly,9782086353654,English,1995
+GB000193,Shadow of the X-Men,,Fantagraphics,9782380617445,French,1989
+GB000194,Dark Watchmen,Garth Ennis,Dark Horse Comics,,English,2005
+GB000195,Amazing Watchmen,Will Eisner,Fantagraphics,9785064138367,English,1986
+GB000196,Chronicles of Bone,Frank Miller,DC Comics,9786571918261,Spanish,2019
+GB000197,The Preacher,,Dark Horse Comics,9786557431329,English,2006
+GB000198,Tales of Saga,Chris Claremont,Drawn and Quarterly,9788537474112,English,1993
+GB000199,Legends of Sandman,Jack Kirby,IDW Publishing,9785680442067,English,2001
+GB000200,Eternal Persepolis,Stan Lee,Drawn and Quarterly,9781003236519,English,1994
+GB000201,Tales of Watchmen,Frank Miller,Dark Horse Comics,9782151070296,Spanish,2014
+GB000202,Amazing Tintin,Alan Moore,Pantheon Books,9785324472099,French,1997
+GB000203,Legends of Tintin,Brian Michael Bendis,Fantagraphics,9784626383806,English,1991
+GB000204,Secret Tintin,Raina Telgemeier,Drawn and Quarterly,9788564205930,English,2022
+GB000205,Legends of Sandman,Osamu Tezuka,Fantagraphics,9783213348039,English,2023
+GB000206,Amazing X-Men,Brian K. Vaughan,Image Comics,9785905992937,English,2006
+GB000207,Chronicles of Tintin,Neil Gaiman,Marvel Comics,9783087059325,English,2024
+GB000208,Secret Sandman,Alan Moore,Image Comics,9781851569154,English,1995
+GB000209,Chronicles of Preacher,Osamu Tezuka,IDW Publishing,9789539264422,English,2021
+GB000210,Shadow of the Astro City,Jeff Smith,DC Comics,9789391725135,English,2006
+GB000211,Chronicles of Sin City,Art Spiegelman,Drawn and Quarterly,9783154100676,English,1999
+GB000212,Amazing Tintin,Mark Millar,IDW Publishing,9787932710405,English,1992
+GB000213,Tales of Sin City,Art Spiegelman,Image Comics,9781815997062,Japanese,1996
+GB000214,Amazing Saga,Neil Gaiman,Marvel Comics,9786884443106,English,1998
+GB000215,Dark Batman,Neil Gaiman,IDW Publishing,9784973103241,English,1991
+GB000216,Tales of Hellboy,Mark Millar,Drawn and Quarterly,9781862565270,English,2002
+GB000217,Dark Bone,Will Eisner,Vertigo,9781158693806,English,1995
+GB000218,Amazing Fables,Osamu Tezuka,,9784160898992,Japanese,2016
+GB000219,Dark Saga,,Dark Horse Comics,9780616329451,Japanese,1994
+GB000220,Eternal Astro City,Raina Telgemeier,IDW Publishing,9787099861622,Japanese,2019
+GB000221,Shadow of the Spider-Man,Stan Lee,Scholastic,9788564679970,German,2004
+GB000222,Amazing Batman,Bryan Lee O'Malley,Scholastic,9780653074505,French,2011
+GB000223,Legends of Hellboy,Robert Kirkman,Drawn and Quarterly,9783247546913,Japanese,1992
+GB000224,Amazing Tintin,Herge,IDW Publishing,9782148628902,Japanese,2018
+GB000225,Adventures in Sandman,Will Eisner,DC Comics,9783457861035,English,2009
+GB000226,Dark Saga,Osamu Tezuka,Scholastic,9782414060293,English,2008
+GB000227,Adventures in Maus,Robert Kirkman,Pantheon Books,9787229034944,English,1986
+GB000228,Amazing X-Men,Chris Claremont,Vertigo,9788969108589,English,2005
+GB000229,Legends of Spider-Man,Osamu Tezuka,Marvel Comics,9785444328309,English,2003
+GB000230,Secret Batman,Alan Moore,Drawn and Quarterly,9786660993538,Italian,2002
+GB000231,Dark X-Men,Herge,Vertigo,9782417248251,Japanese,2021
+GB000232,Adventures in Hellboy,Brian Michael Bendis,IDW Publishing,9784717099917,English,2023
+GB000233,Eternal Spider-Man,Mark Millar,Fantagraphics,9782235697252,English,1989
+GB000234,Dark Daredevil,Brian K. Vaughan,IDW Publishing,9787432927129,French,1986
+GB000235,Amazing Astro City,Brian Michael Bendis,Drawn and Quarterly,9788350583003,English,1988
+GB000236,Secret Hellboy,Grant Morrison,Marvel Comics,9784210447898,English,2023
+GB000237,Chronicles of Daredevil,Osamu Tezuka,,9786033230982,German,1996
+GB000238,The Astro City,Robert Kirkman,Fantagraphics,9780100167618,French,2024
+GB000239,Chronicles of Maus,Alan Moore,Vertigo,9788499261891,English,1992
+GB000240,Tales of Tintin,Jack Kirby,Scholastic,9788356420873,English,2002
+GB000241,Dark Daredevil,Will Eisner,DC Comics,9781972181143,English,1991
+GB000242,Legends of Bone,Chris Claremont,DC Comics,9780455611002,English,1997
+GB000243,Chronicles of Daredevil,Garth Ennis,Drawn and Quarterly,9781552166746,Spanish,2003
+GB000244,Dark Preacher,Brian K. Vaughan,Marvel Comics,9782169797296,English,1989
+GB000245,Shadow of the Watchmen,Grant Morrison,Drawn and Quarterly,9786701450899,Spanish,1993
+GB000246,Secret Smile,Herge,Scholastic,9787562890028,English,2001
+GB000247,Dark Saga,Frank Miller,Drawn and Quarterly,9784083866317,English,2007
+GB000248,Shadow of the Akira,Frank Miller,Drawn and Quarterly,9787016608801,English,1993
+GB000249,Shadow of the Hellboy,Herge,Fantagraphics,9785503758997,English,2015
+GB000250,Secret Akira,Stan Lee,Marvel Comics,9780554885102,German,2000
+GB000251,Amazing Spider-Man,Robert Kirkman,Scholastic,9786373516091,English,1993
+GB000252,Dark Akira,Jeff Smith,Fantagraphics,9780808697829,English,2017
+GB000253,Chronicles of Spider-Man,Mark Millar,Scholastic,9788669346547,French,2006
+GB000254,Chronicles of Preacher,Bryan Lee O'Malley,Fantagraphics,9785833394522,English,2021
+GB000255,Secret Spider-Man,Garth Ennis,Fantagraphics,,English,2022
+GB000256,The Maus,Robert Kirkman,Image Comics,9782043805719,Italian,2002
+GB000257,Eternal Persepolis,Raina Telgemeier,Pantheon Books,9780666580043,English,2004
+GB000258,Dark Persepolis,Garth Ennis,Scholastic,9783347212281,English,2024
+GB000259,Amazing Bone,Raina Telgemeier,Vertigo,9784057202590,English,2023
+GB000260,Shadow of the Hellboy,Osamu Tezuka,Scholastic,9785832818268,English,1990
+GB000261,Tales of X-Men,Will Eisner,Dark Horse Comics,9785439878015,French,2007
+GB000262,Shadow of the Persepolis,Neil Gaiman,IDW Publishing,9786484085887,English,1993
+GB000263,Legends of Maus,Art Spiegelman,Fantagraphics,9782880133613,English,1992
+GB000264,Amazing Sin City,Grant Morrison,DC Comics,9780110248193,English,2007
+GB000265,Amazing Astro City,Chris Claremont,Pantheon Books,9786180919015,English,1987
+GB000266,Tales of Hellboy,Marjane Satrapi,Scholastic,9786607283268,English,2014
+GB000267,Chronicles of Hellboy,Garth Ennis,DC Comics,9782100996881,English,2021
+GB000268,Secret Maus,Brian Michael Bendis,Fantagraphics,9783943129087,English,1997
+GB000269,Tales of Hellboy,Frank Miller,Vertigo,9787552314913,English,2023
+GB000270,Dark Daredevil,Bryan Lee O'Malley,Vertigo,9789955620533,French,1995
+GB000271,Amazing Bone,,Image Comics,9787775478129,French,2007
+GB000272,Legends of Batman,Raina Telgemeier,Dark Horse Comics,9781080996930,English,1990
+GB000273,Eternal Fables,Osamu Tezuka,Image Comics,,English,2000
+GB000274,Adventures in Saga,Herge,Image Comics,9789927503731,English,1997
+GB000275,Adventures in Sandman,Jack Kirby,Fantagraphics,9786770051844,Spanish,2009
+GB000276,Shadow of the Saga,Mark Millar,Pantheon Books,9788463865577,English,1990
+GB000277,The Smile,Grant Morrison,Drawn and Quarterly,9788432225913,English,1990
+GB000278,Secret Spider-Man,Osamu Tezuka,Drawn and Quarterly,9782603029922,English,2023
+GB000279,The Batman,Neil Gaiman,Image Comics,9788699041379,English,1997
+GB000280,Dark Saga,Will Eisner,Pantheon Books,9782984257991,French,2023
+GB000281,Amazing Batman,Stan Lee,DC Comics,9786291279908,English,2018
+GB000282,Tales of Sin City,Osamu Tezuka,Image Comics,9780686508637,Spanish,2020
+GB000283,Amazing X-Men,Jeff Smith,Scholastic,,English,1994
+GB000284,The Smile,Stan Lee,Fantagraphics,9785651269448,English,1999
+GB000285,Secret Bone,Mark Millar,Dark Horse Comics,9787258874495,English,2021
+GB000286,Amazing Batman,Stan Lee,Dark Horse Comics,9781386589026,English,1996
+GB000287,The Sin City,Grant Morrison,Drawn and Quarterly,9781143519066,Spanish,2013
+GB000288,Eternal Hellboy,Bryan Lee O'Malley,DC Comics,9787703843098,Spanish,1997
+GB000289,Adventures in Saga,Neil Gaiman,IDW Publishing,,English,1986
+GB000290,Tales of Sin City,Raina Telgemeier,Vertigo,,German,2021
+GB000291,Chronicles of Preacher,Herge,Marvel Comics,9784518489476,English,2018
+GB000292,Adventures in Daredevil,Chris Claremont,Drawn and Quarterly,9787141633565,Japanese,1987
+GB000293,The Bone,Will Eisner,Vertigo,9781827553942,English,2007
+GB000294,Adventures in Tintin,Jack Kirby,Dark Horse Comics,9783333952111,German,2002
+GB000295,Dark Watchmen,Raina Telgemeier,DC Comics,9789579472846,Japanese,2009
+GB000296,Shadow of the Batman,Neil Gaiman,Fantagraphics,9788085627187,Japanese,2016
+GB000297,The Watchmen,Jack Kirby,Pantheon Books,9785942843479,English,2006
+GB000298,Chronicles of Tintin,Brian Michael Bendis,Dark Horse Comics,9785647292931,English,2009
+GB000299,Adventures in Fables,Brian Michael Bendis,Pantheon Books,9787026728857,English,1995
+GB000300,Eternal Sandman,Mark Millar,Marvel Comics,9783471754558,French,1989
+GB000301,Legends of X-Men,Alan Moore,Pantheon Books,9783998245587,English,2024
+GB000302,Dark Sin City,Mark Millar,Scholastic,9782569961125,English,1995
+GB000303,Secret Hellboy,Robert Kirkman,Scholastic,9787598762202,French,2003
+GB000304,Legends of Sin City,Jack Kirby,Image Comics,9781780068114,English,1992
+GB000305,Tales of Astro City,Marjane Satrapi,Dark Horse Comics,9787228200557,English,2004
+GB000306,Eternal Bone,Raina Telgemeier,Drawn and Quarterly,9782997968845,English,2020
+GB000307,Adventures in Sin City,Chris Claremont,Vertigo,,English,2002
+GB000308,Dark Tintin,Marjane Satrapi,DC Comics,9789308536866,German,2004
+GB000309,Amazing Astro City,Will Eisner,Vertigo,9788944846312,English,
+GB000310,Dark Akira,Robert Kirkman,Scholastic,9780208021442,English,2006
+GB000311,The Persepolis,Frank Miller,Image Comics,,English,1999
+GB000312,Amazing Sin City,Raina Telgemeier,Drawn and Quarterly,9786013673037,English,2002
+GB000313,Tales of Smile,Jack Kirby,Drawn and Quarterly,9785208814743,English,2005
+GB000314,The Maus,Stan Lee,Dark Horse Comics,9780249163009,French,2006
+GB000315,Dark Batman,Garth Ennis,Marvel Comics,9781950052812,English,2017
+GB000316,Secret Fables,Garth Ennis,Drawn and Quarterly,9786524077848,German,1987
+GB000317,Adventures in Saga,Raina Telgemeier,IDW Publishing,9784982182744,English,2015
+GB000318,Dark Watchmen,Herge,Pantheon Books,9789593518638,German,1987
+GB000319,Eternal Batman,Bryan Lee O'Malley,Vertigo,9781181022031,English,2006
+GB000320,Tales of Sandman,Jeff Smith,Pantheon Books,9789940539103,French,2019
+GB000321,Tales of Akira,Neil Gaiman,IDW Publishing,9785094801413,English,2012
+GB000322,Tales of Spider-Man,Will Eisner,Fantagraphics,9788392886195,English,1998
+GB000323,Amazing Spider-Man,Brian K. Vaughan,Image Comics,9785289755855,English,2018
+GB000324,Amazing Daredevil,Bryan Lee O'Malley,Dark Horse Comics,9786845776004,English,1999
+GB000325,Eternal Batman,,DC Comics,9783504888992,English,2000
+GB000326,Dark X-Men,Grant Morrison,Image Comics,9783344196931,English,2023
+GB000327,Dark Saga,Osamu Tezuka,Scholastic,9789409610556,Japanese,1992
+GB000328,Tales of Persepolis,Bryan Lee O'Malley,DC Comics,9780480589258,French,2010
+GB000329,Chronicles of Sandman,Mark Millar,Drawn and Quarterly,9788136462251,German,2022
+GB000330,The Fables,Mark Millar,Vertigo,9786227837693,English,2018
+GB000331,Eternal Persepolis,Will Eisner,Marvel Comics,9785911665535,English,2013
+GB000332,The Hellboy,Brian K. Vaughan,IDW Publishing,9789270335211,French,2014
+GB000333,Adventures in Batman,Marjane Satrapi,DC Comics,9784770538338,English,1993
+GB000334,Legends of Fables,Osamu Tezuka,Scholastic,9780698042043,German,1995
+GB000335,Shadow of the Bone,Neil Gaiman,Drawn and Quarterly,9781645104636,French,1986
+GB000336,Tales of Daredevil,Osamu Tezuka,Scholastic,9783878003845,English,1997
+GB000337,Chronicles of Watchmen,Garth Ennis,IDW Publishing,9783840460843,English,2005
+GB000338,Amazing Batman,Frank Miller,Pantheon Books,9786392649578,English,unknown
+GB000339,Chronicles of Fables,Jack Kirby,Image Comics,9782629251881,English,2019
+GB000340,Chronicles of Watchmen,Art Spiegelman,Pantheon Books,9787423122099,Italian,2005
+GB000341,Shadow of the Persepolis,Bryan Lee O'Malley,Dark Horse Comics,9785172897526,English,1987
+GB000342,Chronicles of Saga,Jack Kirby,Dark Horse Comics,9784633312797,English,1986
+GB000343,Dark Persepolis,,Pantheon Books,9786569998808,German,2024
+GB000344,Dark Sandman,Will Eisner,Fantagraphics,9788680347644,English,1988
+GB000345,Amazing Hellboy,Bryan Lee O'Malley,DC Comics,9787718129826,French,1995
+GB000346,Dark Watchmen,,Drawn and Quarterly,9787145211175,English,1998
+GB000347,Amazing Smile,Bryan Lee O'Malley,Image Comics,9780259222206,English,2010
+GB000348,Dark Hellboy,Brian K. Vaughan,Marvel Comics,9780940777809,Japanese,1998
+GB000349,Adventures in Maus,Jeff Smith,Drawn and Quarterly,,English,2014
+GB000350,Chronicles of Sandman,Garth Ennis,DC Comics,9789945101622,English,1988
+GB000351,Shadow of the Fables,Brian K. Vaughan,Drawn and Quarterly,9780145561681,German,2009
+GB000352,Chronicles of Spider-Man,Robert Kirkman,IDW Publishing,9783390198179,English,2019
+GB000353,Legends of Preacher,Bryan Lee O'Malley,IDW Publishing,9789529978772,English,2022
+GB000354,Adventures in Hellboy,Jack Kirby,DC Comics,,English,2015
+GB000355,Adventures in Hellboy,Robert Kirkman,Marvel Comics,9788501556990,English,2018
+GB000356,Adventures in Daredevil,Art Spiegelman,Drawn and Quarterly,9782727857608,Spanish,1988
+GB000357,Secret Fables,Raina Telgemeier,DC Comics,9785124056829,English,2007
+GB000358,Chronicles of Spider-Man,Marjane Satrapi,IDW Publishing,9786173574384,German,2003
+GB000359,Secret Sandman,Jack Kirby,Marvel Comics,9787823578452,English,1987
+GB000360,Tales of Smile,Grant Morrison,Dark Horse Comics,9786810409157,German,2015
+GB000361,Tales of Smile,Marjane Satrapi,DC Comics,9783533448571,English,2005
+GB000362,Chronicles of Bone,Stan Lee,DC Comics,9788138585424,Spanish,2021
+GB000363,Chronicles of Sin City,Marjane Satrapi,Scholastic,9787020701601,Japanese,2020
+GB000364,Chronicles of Akira,Bryan Lee O'Malley,IDW Publishing,9788179217174,English,1998
+GB000365,Dark Tintin,Will Eisner,,9785625577017,English,2002
+GB000366,Dark Akira,Brian K. Vaughan,Vertigo,9789281615814,German,2024
+GB000367,Amazing Preacher,Will Eisner,Scholastic,9787615396695,English,1996
+GB000368,Adventures in Saga,Frank Miller,Scholastic,,Japanese,1993
+GB000369,Tales of Astro City,Art Spiegelman,Drawn and Quarterly,9781329022784,French,1989
+GB000370,Shadow of the Akira,Jack Kirby,Dark Horse Comics,9784946519098,French,2006
+GB000371,Chronicles of Hellboy,Neil Gaiman,IDW Publishing,9780851403696,Spanish,1989
+GB000372,Amazing Astro City,Mark Millar,Pantheon Books,9787238656242,English,
+GB000373,The Batman,Osamu Tezuka,Pantheon Books,9781267969278,Italian,1994
+GB000374,Dark Astro City,Garth Ennis,Dark Horse Comics,,English,2024
+GB000375,The Tintin,Garth Ennis,Marvel Comics,9782847818913,English,1991
+GB000376,Tales of Fables,Jeff Smith,Vertigo,9788077879565,French,2007
+GB000377,Legends of Hellboy,Brian K. Vaughan,DC Comics,9784940792904,French,2024
+GB000378,Shadow of the Watchmen,Marjane Satrapi,Drawn and Quarterly,9781442944401,English,2018
+GB000379,Shadow of the Batman,Chris Claremont,IDW Publishing,9783728051292,Japanese,2002
+GB000380,Amazing Astro City,Will Eisner,Drawn and Quarterly,9783950410276,German,1996
+GB000381,Dark Fables,Will Eisner,Pantheon Books,9787428604765,French,2010
+GB000382,The Spider-Man,Raina Telgemeier,IDW Publishing,9789454414967,Spanish,2013
+GB000383,Adventures in Maus,Herge,IDW Publishing,9785800106181,French,1997
+GB000384,Secret Persepolis,Marjane Satrapi,,9789109391119,English,1987
+GB000385,Shadow of the Saga,Stan Lee,Image Comics,9781746542140,English,2015
+GB000386,Secret Sandman,Robert Kirkman,Vertigo,9787396271286,English,1990
+GB000387,Tales of Akira,Robert Kirkman,Marvel Comics,9789470720064,English,1990
+GB000388,Secret Astro City,Jeff Smith,DC Comics,9787661830671,English,2017
+GB000389,Secret Daredevil,Marjane Satrapi,Pantheon Books,9785851743280,English,1991
+GB000390,Adventures in Hellboy,Mark Millar,Marvel Comics,9787173203093,French,2008
+GB000391,Tales of Fables,Marjane Satrapi,Drawn and Quarterly,9780050506138,English,2014
+GB000392,Eternal Batman,Jeff Smith,Dark Horse Comics,9782707903202,Spanish,1988
+GB000393,Legends of Spider-Man,Chris Claremont,Scholastic,9781117993136,English,2023
+GB000394,Amazing Daredevil,Stan Lee,Scholastic,9783092511426,English,2006
+GB000395,Secret Fables,Brian K. Vaughan,Drawn and Quarterly,,English,2023
+GB000396,Tales of Hellboy,Brian Michael Bendis,Drawn and Quarterly,9782487632909,French,1999
+GB000397,Dark Sin City,Marjane Satrapi,IDW Publishing,9783318195883,English,2021
+GB000398,Adventures in Bone,Neil Gaiman,Dark Horse Comics,9787722005436,English,1995
+GB000399,Shadow of the Akira,Neil Gaiman,Marvel Comics,9782207811379,German,2020
+GB000400,Amazing Maus,Art Spiegelman,Dark Horse Comics,9783136363179,German,2006
+GB000401,Amazing Batman,Jack Kirby,Scholastic,9785273543520,English,2010
+GB000402,The Bone,Grant Morrison,Marvel Comics,9786253492929,Japanese,2015
+GB000403,Adventures in Sin City,Brian Michael Bendis,Fantagraphics,9789774063356,English,1999
+GB000404,Shadow of the Batman,Jeff Smith,DC Comics,9780780686717,English,1988
+GB000405,Tales of Fables,Alan Moore,Pantheon Books,9785431074279,Spanish,1994
+GB000406,The Akira,Chris Claremont,Image Comics,9782570165804,Japanese,2011
+GB000407,Legends of Fables,Jeff Smith,Dark Horse Comics,9789508501657,Japanese,1991
+GB000408,Secret X-Men,Brian K. Vaughan,Fantagraphics,9783253817933,German,2021
+GB000409,Legends of Smile,Brian Michael Bendis,Vertigo,9785778817884,English,2009
+GB000410,Secret Sin City,Jack Kirby,Drawn and Quarterly,9782411241272,English,2011
+GB000411,Eternal Watchmen,Marjane Satrapi,Pantheon Books,9782756704310,Italian,2020
+GB000412,Adventures in Smile,Art Spiegelman,Pantheon Books,9787988774924,English,2006
+GB000413,Legends of Persepolis,Osamu Tezuka,IDW Publishing,9782547292842,Italian,1989
+GB000414,Chronicles of Saga,Will Eisner,Marvel Comics,9789274523805,English,2006
+GB000415,Chronicles of X-Men,Chris Claremont,Fantagraphics,9784106727520,Italian,2020
+GB000416,Eternal Smile,Art Spiegelman,,9789297517028,English,2004
+GB000417,The Astro City,,Dark Horse Comics,9785093983430,English,1991
+GB000418,Dark Sin City,Herge,Pantheon Books,9789980562656,English,2006
+GB000419,Legends of X-Men,Garth Ennis,Vertigo,9781376742662,Italian,2021
+GB000420,Shadow of the Sin City,Grant Morrison,Dark Horse Comics,9785196106462,English,2019
+GB000421,Shadow of the Batman,Jack Kirby,Image Comics,,Japanese,2004
+GB000422,The Batman,Robert Kirkman,Vertigo,9781462730147,Spanish,2016
+GB000423,Tales of X-Men,Jeff Smith,Drawn and Quarterly,9787158904290,English,n.d.
+GB000424,Chronicles of X-Men,Brian K. Vaughan,DC Comics,9785044818321,English,2012
+GB000425,Chronicles of Fables,Art Spiegelman,IDW Publishing,9784518952028,Japanese,2005
+GB000426,Dark Preacher,Art Spiegelman,Image Comics,9788338988816,English,1995
+GB000427,Tales of Spider-Man,Grant Morrison,DC Comics,9785279852401,English,2005
+GB000428,Chronicles of Persepolis,Marjane Satrapi,Image Comics,9786110760310,English,1991
+GB000429,Eternal Sandman,Osamu Tezuka,Marvel Comics,9781401193932,Spanish,1988
+GB000430,The Sin City,Grant Morrison,Vertigo,9785289389119,Spanish,2008
+GB000431,Eternal Maus,Jack Kirby,Vertigo,9780138759271,English,2020
+GB000432,Secret Astro City,Brian Michael Bendis,Dark Horse Comics,9781517182754,English,2012
+GB000433,The Sin City,Art Spiegelman,Drawn and Quarterly,9787947386463,English,2004
+GB000434,Dark X-Men,Brian K. Vaughan,DC Comics,9781678112669,Italian,2017
+GB000435,Chronicles of Sin City,Garth Ennis,Dark Horse Comics,9786136749946,English,2024
+GB000436,Shadow of the Astro City,Osamu Tezuka,Fantagraphics,9781147732010,English,2015
+GB000437,Dark Watchmen,Brian K. Vaughan,Pantheon Books,9782499118773,French,2006
+GB000438,Dark Tintin,Herge,Vertigo,9788006167567,English,2020
+GB000439,The Saga,Raina Telgemeier,Vertigo,9787624671978,Japanese,1996
+GB000440,Shadow of the Tintin,Osamu Tezuka,Fantagraphics,,Japanese,2018
+GB000441,Shadow of the Sandman,Grant Morrison,IDW Publishing,9780561655650,English,2023
+GB000442,Adventures in Persepolis,Marjane Satrapi,Scholastic,9784152085076,English,1990
+GB000443,Amazing Bone,Alan Moore,Drawn and Quarterly,9786965917135,English,2006
+GB000444,Secret Saga,Bryan Lee O'Malley,Vertigo,9783718344049,English,2013
+GB000445,Adventures in Sin City,Jeff Smith,Marvel Comics,9781987635148,English,2003
+GB000446,Amazing Fables,Art Spiegelman,Dark Horse Comics,9789878208297,English,2002
+GB000447,Dark Bone,Raina Telgemeier,Scholastic,9789083572324,Japanese,2013
+GB000448,Amazing Daredevil,Frank Miller,Dark Horse Comics,,Japanese,2003
+GB000449,Legends of Akira,Osamu Tezuka,Fantagraphics,9780324204482,Italian,2013
+GB000450,The Tintin,Alan Moore,,9785941651623,Japanese,1991
+GB000451,Eternal Spider-Man,Herge,Scholastic,9784713915596,Spanish,2019
+GB000452,Adventures in Preacher,Jack Kirby,Image Comics,9784764907851,English,1999
+GB000453,Amazing Tintin,Will Eisner,Vertigo,9785754090034,Japanese,1995
+GB000454,Legends of X-Men,Stan Lee,Fantagraphics,9786064413432,Japanese,2014
+GB000455,Secret Preacher,Neil Gaiman,Vertigo,9787656124815,Japanese,2017
+GB000456,Eternal Daredevil,Chris Claremont,DC Comics,9787206345911,German,1997
+GB000457,Eternal Batman,Bryan Lee O'Malley,Pantheon Books,9787724295431,Japanese,2006
+GB000458,Chronicles of Astro City,Mark Millar,Scholastic,9788931734206,English,1987
+GB000459,Shadow of the Bone,Grant Morrison,Marvel Comics,9789108677133,Spanish,1996
+GB000460,Legends of Hellboy,Osamu Tezuka,Pantheon Books,9789343626204,English,1999
+GB000461,Adventures in Akira,Will Eisner,IDW Publishing,9781072563669,English,2015
+GB000462,Tales of Fables,Neil Gaiman,DC Comics,9787599004896,English,2001
+GB000463,Amazing X-Men,Grant Morrison,Fantagraphics,9784287572158,English,1997
+GB000464,Legends of Spider-Man,Art Spiegelman,DC Comics,9784564494856,Italian,2017
+GB000465,Secret Tintin,Grant Morrison,Fantagraphics,9780320320742,Japanese,2014
+GB000466,Amazing Spider-Man,Osamu Tezuka,DC Comics,9787771215134,English,2021
+GB000467,Chronicles of Smile,Robert Kirkman,Scholastic,9783908926137,Japanese,2023
+GB000468,Secret Watchmen,Marjane Satrapi,Marvel Comics,9781520177749,English,2023
+GB000469,Secret Sandman,,Drawn and Quarterly,9782304501896,English,2022
+GB000470,Legends of Saga,Will Eisner,Pantheon Books,9782664214764,English,1999
+GB000471,Shadow of the Batman,Garth Ennis,Marvel Comics,9783776749961,Japanese,2018
+GB000472,Secret Saga,Brian Michael Bendis,Pantheon Books,9785732788147,English,2018
+GB000473,Dark Hellboy,,Image Comics,9783864908108,French,2005
+GB000474,Amazing Preacher,Stan Lee,Drawn and Quarterly,9784549180172,French,2022
+GB000475,Amazing Sandman,Frank Miller,Pantheon Books,,Japanese,2005
+GB000476,Shadow of the Bone,Stan Lee,Pantheon Books,9786102776974,English,1986
+GB000477,Shadow of the X-Men,Mark Millar,Vertigo,9780310303723,English,1994
+GB000478,Eternal Maus,Frank Miller,Vertigo,9787601227770,German,1995
+GB000479,Shadow of the Persepolis,Jack Kirby,Vertigo,9780501667998,English,2011
+GB000480,The Tintin,Mark Millar,Drawn and Quarterly,9783080695814,English,2017
+GB000481,Amazing Tintin,Stan Lee,Drawn and Quarterly,9787602437573,French,2008
+GB000482,Shadow of the Daredevil,Bryan Lee O'Malley,,9786657293417,English,2004
+GB000483,Adventures in Saga,Bryan Lee O'Malley,Drawn and Quarterly,9787433800545,English,2012
+GB000484,Chronicles of Smile,Neil Gaiman,Marvel Comics,9789318374550,English,1993
+GB000485,Eternal Bone,Grant Morrison,Fantagraphics,9780771199180,French,1992
+GB000486,Chronicles of Spider-Man,Jack Kirby,IDW Publishing,9787871255213,English,2004
+GB000487,Amazing Watchmen,Will Eisner,Drawn and Quarterly,9782145653286,English,2018
+GB000488,Chronicles of Preacher,Brian Michael Bendis,Pantheon Books,9785072081155,Japanese,2019
+GB000489,Chronicles of Preacher,Neil Gaiman,Pantheon Books,,German,1995
+GB000490,Legends of Smile,Bryan Lee O'Malley,Image Comics,,German,2014
+GB000491,Secret Astro City,Grant Morrison,Fantagraphics,9783188485200,Italian,2004
+GB000492,Eternal Bone,Will Eisner,Vertigo,9781054851017,German,2018
+GB000493,The Akira,Art Spiegelman,Dark Horse Comics,9789893544926,Japanese,2023
+GB000494,Adventures in Spider-Man,Art Spiegelman,Fantagraphics,9787126611062,English,2009
+GB000495,Dark Sin City,Garth Ennis,Fantagraphics,9788649767762,English,
+GB000496,Dark Akira,Grant Morrison,,9783770285196,Japanese,1993
+GB000497,Secret Hellboy,Neil Gaiman,Fantagraphics,,English,2009
+GB000498,Legends of Hellboy,Jack Kirby,Image Comics,9780185106794,Japanese,2017
+GB000499,Secret Astro City,Osamu Tezuka,Scholastic,9788777251996,English,1994
+GB000500,Amazing Daredevil,Raina Telgemeier,DC Comics,9784120948181,Spanish,2014

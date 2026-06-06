@@ -1,0 +1,61 @@
+@startuml all_relationships
+!pragma layout smetana
+!include _style.iuml
+skinparam classAttributeIconSize 0
+title Figure 5 - Object-Oriented Class Relationships (Dream Book Shop)
+
+class CLIController {
+  - validator : InputValidator
+  + run()
+}
+class InputValidator
+class BookAnalyser
+class ChartGenerator
+class ReportGenerator
+class BookRepository
+class Book
+
+interface AnalysisStrategy {
+  + analyse(books)
+}
+class PublicationTrendAnalysis
+class TopAuthorAnalysis
+
+abstract class Chart
+class BarChart
+class LineChart
+class PieChart
+
+' Association (two-way collaboration)
+CLIController --> BookAnalyser : association
+
+' Directed association (one-way)
+CLIController --> ChartGenerator : directed association
+
+' Composition (strong ownership)
+CLIController *-- InputValidator : composition
+
+' Aggregation (weak whole-part)
+BookRepository o-- "0..*" Book : aggregation
+
+' Generalization (inheritance)
+Chart <|-- BarChart
+Chart <|-- LineChart
+Chart <|-- PieChart
+
+' Realization (interface implementation)
+AnalysisStrategy <|.. PublicationTrendAnalysis
+AnalysisStrategy <|.. TopAuthorAnalysis
+
+' Dependency (temporary use)
+ReportGenerator ..> BookAnalyser : dependency
+
+legend right
+  --> association / directed association
+  *-- composition (filled diamond)
+  o-- aggregation (hollow diamond)
+  <|-- generalization (inheritance)
+  <|.. realization (interface)
+  ..> dependency
+endlegend
+@enduml
