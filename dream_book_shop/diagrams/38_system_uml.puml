@@ -1,5 +1,5 @@
 @startuml system_uml
-!pragma layout smetana
+skinparam linetype ortho
 skinparam backgroundColor #FFFFFF
 skinparam shadowing false
 skinparam roundcorner 12
