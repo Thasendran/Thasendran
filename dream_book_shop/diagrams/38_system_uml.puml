@@ -7,13 +7,20 @@ skinparam defaultFontName Segoe UI
 skinparam defaultFontSize 12
 skinparam ArrowThickness 1.2
 skinparam classAttributeIconSize 0
-skinparam Nodesep 45
+skinparam Nodesep 40
 skinparam Ranksep 55
+hide empty members
 hide circle
 skinparam titleFontColor #1B2A41
 skinparam titleFontSize 16
 skinparam titleFontStyle bold
 skinparam ArrowColor #34495E
+skinparam package {
+  BackgroundColor #F7F9FC
+  BorderColor #9AA9BD
+  FontColor #2F4B7C
+  FontStyle bold
+}
 skinparam class {
   BackgroundColor #EEF3FB
   HeaderBackgroundColor #4C72B0
@@ -29,100 +36,124 @@ skinparam interface {
 }
 title Figure 38 - UML Class Diagram for the Dream Book Shop Dataset Processing Application
 
-class Book {
-  + bnb_id
-  + title
-  + author
-  + publisher
-  + isbn
-  + language
-  + year
+package "Control Layer" {
+  class CLIController {
+    - facade : ApplicationFacade
+    - validator : InputValidator
+    + display_menu()
+    + run()
+  }
+  class InputValidator {
+    + validate_menu_choice(value)
+  }
+  class ApplicationFacade {
+    + prepare_data()
+    + run_analysis()
+    + generate_output()
+  }
 }
 
-class DatasetLoader {
-  - file_path
-  + load_books()
+package "Data Layer" {
+  class DatasetLoader {
+    - file_path
+    + load_books()
+  }
+  class DataCleaner {
+    + clean_books(books)
+    + clean_year(raw_year)
+  }
+  class BookRepository {
+    - books : List<Book>
+    + add_books(books)
+    + get_all_books()
+    + get_total_books()
+  }
+  class Book {
+    + bnb_id
+    + title
+    + author
+    + publisher
+    + isbn
+    + language
+    + year
+  }
 }
 
-class DataCleaner {
-  + clean_books(books)
-  + clean_year(raw_year)
+package "Analysis and Output Services" {
+  class BookAnalyser {
+    - strategy : AnalysisStrategy
+    + set_strategy(strategy)
+    + run()
+  }
+  interface AnalysisStrategy {
+    + analyse(books)
+  }
+  class ReportGenerator {
+    + format_dict(title, data)
+    + format_missing_isbn(result)
+  }
+  class ChartGenerator {
+    + generate(chart_type, data, title, file_name)
+  }
+  class ChartFactory {
+    + create_chart(chart_type)
+  }
 }
 
-class BookRepository {
-  - books : List<Book>
-  + add_books(books)
-  + get_all_books()
-  + get_total_books()
+package "Analysis Strategy Classes" {
+  class PublicationTrendAnalysis {
+    + analyse(books)
+  }
+  class TopAuthorAnalysis {
+    + analyse(books)
+  }
+  class LanguageDistributionAnalysis {
+    + analyse(books)
+  }
+  class PublisherAnalysis {
+    + analyse(books)
+  }
+  class MissingISBNAnalysis {
+    + analyse(books)
+  }
+  class YearLanguageAnalysis {
+    + analyse(books)
+  }
 }
 
-interface AnalysisStrategy {
-  + analyse(books)
-}
-class PublicationTrendAnalysis {
-  + analyse(books)
-}
-class TopAuthorAnalysis {
-  + analyse(books)
-}
-class LanguageDistributionAnalysis {
-  + analyse(books)
-}
-class PublisherAnalysis {
-  + analyse(books)
-}
-class MissingISBNAnalysis {
-  + analyse(books)
-}
-class YearLanguageAnalysis {
-  + analyse(books)
+package "Chart Hierarchy" {
+  abstract class Chart {
+    + generate(data, title, file_name)
+    + save(file_name)
+  }
+  class BarChart {
+    + generate()
+  }
+  class LineChart {
+    + generate()
+  }
+  class PieChart {
+    + generate()
+  }
 }
 
-abstract class Chart {
-  + output_dir
-  + generate(data, title, file_name)
-  + save(file_name)
-}
-class BarChart
-class LineChart
-class PieChart
+' ---- relationships ----
+CLIController --> ApplicationFacade : uses
+CLIController *-- InputValidator : owns
 
-class ChartFactory {
-  + create_chart(chart_type)
-}
-class ChartGenerator {
-  + generate(chart_type, data, title, file_name)
-}
+ApplicationFacade --> DatasetLoader
+ApplicationFacade --> DataCleaner
+ApplicationFacade --> BookRepository
+ApplicationFacade --> BookAnalyser
+ApplicationFacade --> ReportGenerator
+ApplicationFacade --> ChartGenerator
 
-class ReportGenerator {
-  + format_dict(title, data)
-  + format_missing_isbn(result)
-  + format_year_language(result)
-}
-
-class ApplicationFacade {
-  + prepare_data()
-  + run_publication_trends()
-  + run_top_authors()
-  + run_language_distribution()
-  + run_publisher_analysis()
-  + run_missing_isbn()
-  + run_year_language()
-}
-
-class CLIController {
-  - validator : InputValidator
-  + display_menu()
-  + run()
-}
-class InputValidator {
-  + validate_menu_choice(value)
-}
-
-' relationships
 DatasetLoader ..> Book : creates
 DataCleaner ..> Book : cleans
 BookRepository o-- "0..*" Book : stores
+
+BookAnalyser --> AnalysisStrategy : uses
+ReportGenerator ..> AnalysisStrategy : depends
 
 AnalysisStrategy <|.. PublicationTrendAnalysis
 AnalysisStrategy <|.. TopAuthorAnalysis
@@ -131,19 +162,15 @@ AnalysisStrategy <|.. PublisherAnalysis
 AnalysisStrategy <|.. MissingISBNAnalysis
 AnalysisStrategy <|.. YearLanguageAnalysis
 
+ChartGenerator --> ChartFactory : uses
+ChartFactory ..> Chart : creates
 Chart <|-- BarChart
 Chart <|-- LineChart
 Chart <|-- PieChart
-ChartFactory ..> Chart : creates
-ChartGenerator --> ChartFactory : uses
 
-ApplicationFacade --> DatasetLoader
-ApplicationFacade --> DataCleaner
-ApplicationFacade --> BookRepository
-ApplicationFacade --> ReportGenerator
-ApplicationFacade --> ChartGenerator
-ApplicationFacade ..> AnalysisStrategy : uses
-
-CLIController --> ApplicationFacade
-CLIController *-- InputValidator
+legend bottom
+  Strategy: six analysis classes implement AnalysisStrategy
+  Factory Method: ChartFactory creates BarChart / LineChart / PieChart
+  Facade: ApplicationFacade coordinates loading, cleaning, analysis, reporting and charts
+endlegend
 @enduml
