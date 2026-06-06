@@ -1,0 +1,149 @@
+@startuml system_uml
+!pragma layout smetana
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam roundcorner 12
+skinparam defaultFontName Segoe UI
+skinparam defaultFontSize 12
+skinparam ArrowThickness 1.2
+skinparam classAttributeIconSize 0
+skinparam Nodesep 45
+skinparam Ranksep 55
+hide circle
+skinparam titleFontColor #1B2A41
+skinparam titleFontSize 16
+skinparam titleFontStyle bold
+skinparam ArrowColor #34495E
+skinparam class {
+  BackgroundColor #EEF3FB
+  HeaderBackgroundColor #4C72B0
+  BorderColor #2F4B7C
+  FontColor #1B2A41
+  FontStyle bold
+  AttributeFontColor #34495E
+  AttributeFontSize 11
+}
+skinparam interface {
+  BackgroundColor #FCEFE3
+  BorderColor #C0653B
+}
+title Figure 38 - UML Class Diagram for the Dream Book Shop Dataset Processing Application
+
+class Book {
+  + bnb_id
+  + title
+  + author
+  + publisher
+  + isbn
+  + language
+  + year
+}
+
+class DatasetLoader {
+  - file_path
+  + load_books()
+}
+
+class DataCleaner {
+  + clean_books(books)
+  + clean_year(raw_year)
+}
+
+class BookRepository {
+  - books : List<Book>
+  + add_books(books)
+  + get_all_books()
+  + get_total_books()
+}
+
+interface AnalysisStrategy {
+  + analyse(books)
+}
+class PublicationTrendAnalysis {
+  + analyse(books)
+}
+class TopAuthorAnalysis {
+  + analyse(books)
+}
+class LanguageDistributionAnalysis {
+  + analyse(books)
+}
+class PublisherAnalysis {
+  + analyse(books)
+}
+class MissingISBNAnalysis {
+  + analyse(books)
+}
+class YearLanguageAnalysis {
+  + analyse(books)
+}
+
+abstract class Chart {
+  + output_dir
+  + generate(data, title, file_name)
+  + save(file_name)
+}
+class BarChart
+class LineChart
+class PieChart
+
+class ChartFactory {
+  + create_chart(chart_type)
+}
+class ChartGenerator {
+  + generate(chart_type, data, title, file_name)
+}
+
+class ReportGenerator {
+  + format_dict(title, data)
+  + format_missing_isbn(result)
+  + format_year_language(result)
+}
+
+class ApplicationFacade {
+  + prepare_data()
+  + run_publication_trends()
+  + run_top_authors()
+  + run_language_distribution()
+  + run_publisher_analysis()
+  + run_missing_isbn()
+  + run_year_language()
+}
+
+class CLIController {
+  - validator : InputValidator
+  + display_menu()
+  + run()
+}
+class InputValidator {
+  + validate_menu_choice(value)
+}
+
+' relationships
+DatasetLoader ..> Book : creates
+DataCleaner ..> Book : cleans
+BookRepository o-- "0..*" Book : stores
+
+AnalysisStrategy <|.. PublicationTrendAnalysis
+AnalysisStrategy <|.. TopAuthorAnalysis
+AnalysisStrategy <|.. LanguageDistributionAnalysis
+AnalysisStrategy <|.. PublisherAnalysis
+AnalysisStrategy <|.. MissingISBNAnalysis
+AnalysisStrategy <|.. YearLanguageAnalysis
+
+Chart <|-- BarChart
+Chart <|-- LineChart
+Chart <|-- PieChart
+ChartFactory ..> Chart : creates
+ChartGenerator --> ChartFactory : uses
+
+ApplicationFacade --> DatasetLoader
+ApplicationFacade --> DataCleaner
+ApplicationFacade --> BookRepository
+ApplicationFacade --> ReportGenerator
+ApplicationFacade --> ChartGenerator
+ApplicationFacade ..> AnalysisStrategy : uses
+
+CLIController --> ApplicationFacade
+CLIController *-- InputValidator
+@enduml
